@@ -1,20 +1,6 @@
 {
     "projects":[
         {
-            "id": "1",
-            "name": "Trouve ton plat",
-            "categoryName": "Site Web",
-            "category": "Sites Web",
-            "client": "IUT Lyon 1 (projet noté)",
-            "date": "23 Janvier 2022",
-            "link": "",
-            "images": ["assets/img/portfolio/trouvetonplat.jpg", "assets/img/portfolio/trouvetonplat2.jpg", "assets/img/portfolio/trouvetonplat3.jpg"],
-            "languages": ["php-plain", "html5-plain", "css3-plain", "javascript-plain"],
-            "languagesNames": ["PHP", "HTML", "CSS", "JavaScript"],
-            "finished": true,
-            "description": "Ce site web a été créé par 4 développeurs dans le cadre d'un projet noté à notre université. Nous l'avons réalisé en PHP et c'était notre premier projet utilisant ce langage. Le but de ce site était de créer une communauté de cuisiniers. Vous pouvez vous inscrire pour faire partie de cette communauté et créer un plat. Vous pouvez également participer à des événements avec toute la communauté, où vous deviez présenter un de vos meilleurs plats. Et la communauté peut le noter."
-        },
-        {
             "id": "2",
             "name": "Système Solaire",
             "categoryName": "Modélisation 3D",
@@ -41,20 +27,6 @@
             "languagesNames": ["JavaScript", "HTML", "CSS"],
             "finished": false,
             "description": "Ce site web a été créé avec JavaScript. Le but de ce site est de jouer à Pacman avec un système de score et une session, afin que vous puissiez jouer avec vos amis lors d'une soirée et voir qui sera le meilleur ! J'ai créé une petite animation lorsque vous accédez au site."
-        },
-        {
-            "id": "4",
-            "name": "Jeu d'échecs",
-            "categoryName": "Jeux",
-            "category": "Jeux",
-            "client": "Aucun",
-            "date": "07 Avril 2023",
-            "link": "",
-            "images": ["assets/img/portfolio/chessgame.jpg"],
-            "languages": ["javascript-plain", "html5-plain", "css3-plain"],
-            "languagesNames": ["Javascript", "HTML", "CSS"],
-            "finished": false,
-            "description": "Ce jeu est développé en JavaScript. Son objectif était de m'entraîner à utiliser JavaScript de manière efficace, et un jeu d'échecs n'est pas si facile à développer. Il n'est actuellement pas terminé."
         },
         {
             "id": "5",
@@ -137,8 +109,36 @@
             "images": ["assets/img/portfolio/ownlang.png"],
             "languages": ["rust-plain"],
             "languagesNames": ["Rust"],
-            "finished": false,
+            "finished": true,
             "description": "Own-Lang est un langage de programmation personnalisé développé pour explorer la construction de compilateurs, l'analyse syntaxique et la génération de code assembleur. Ce projet, écrit en Rust, comprend un pipeline complet qui convertit la syntaxe Own-Lang en un arbre syntaxique abstrait (AST) et génère du code assembleur NASM pour l'architecture x86_64. Les fonctionnalités incluent la prise en charge de la définition de fonctions, des déclarations de variables, des expressions arithmétiques, ainsi que des structures de contrôle telles que les boucles for, while et les instructions conditionnelles if. Le projet est structuré avec des dossiers dédiés pour les fichiers source (/src) et des exemples de code Own-Lang (/own_files). Pour plus d'informations ou pour explorer le code, visitez le dépôt GitHub."
+        },
+        {
+            "id": "11",
+            "name": "Lucchat",
+            "categoryName": "Application",
+            "category": "Applications",
+            "client": "Aucun",
+            "date": "17 Aout 2025",
+            "link": "https://github.com/Lucchat",
+            "images": ["assets/img/portfolio/lucchat.jpg"],
+            "languages": ["rust-plain", "mongodb-plain", "angular-plain", "tauri-plain"],
+            "languagesNames": ["Rust", "MongoDB", "Angular", "Tauri"],
+            "finished": false,
+            "description": "Lucchat est une application de messagerie instantanée sécurisée développée avec Rust, Tauri et Angular, conçue autour de communications chiffrées de bout en bout à l’aide du protocole Signal. Le projet est divisé en deux parties principales : une API backend écrite en Rust, responsable de la logique métier, de la gestion des utilisateurs et des échanges sécurisés, ainsi qu’un client desktop moderne construit avec Tauri et Angular. Lucchat met l’accent sur la confidentialité, la performance et l’expérience utilisateur, tout en explorant des concepts avancés liés à l’architecture d’applications sécurisées, au chiffrement, à la gestion de sessions et aux systèmes full-stack. Ce projet illustre ma capacité à concevoir une application orientée sécurité, à structurer un écosystème complet entre backend et interface utilisateur, et à travailler sur des problématiques proches des standards modernes de messagerie privée. Pour plus d’informations ou pour explorer le code, visitez le dépôt GitHub."
+        },
+        {
+            "id": "12",
+            "name": "My Own Arch Linux Installer",
+            "categoryName": "Application",
+            "category": "Applications",
+            "client": "Aucun",
+            "date": "20 Décembre 2025",
+            "link": "https://github.com/shvvkz/shaakz-caelestia-arch",
+            "images": ["assets/img/portfolio/archlinux.jpg", "assets/img/portfolio/archlinux2.png", "assets/img/portfolio/archlinux3.png", "assets/img/portfolio/archlinux4.png"],
+            "languages": ["shell-plain"],
+            "languagesNames": ["Shell"],
+            "finished": true,
+            "description": "My Own Arch Linux Installer est un installateur personnalisé pour Arch Linux développé en Shell, conçu pour automatiser et simplifier l’installation d’un environnement Arch complet selon une configuration précise. Le projet permet de mettre en place rapidement un système basé sur Arch Linux avec des choix prédéfinis, une structure cohérente et des scripts adaptés à un usage personnel. Il met l’accent sur l’automatisation, la reproductibilité et la personnalisation de l’environnement Linux, en évitant les étapes manuelles répétitives généralement nécessaires lors d’une installation classique d’Arch. Ce projet illustre ma capacité à travailler avec des scripts système, à comprendre le fonctionnement bas niveau d’une distribution Linux, à automatiser des processus d’installation et à créer un environnement de développement ou d’utilisation entièrement contrôlé. Pour plus d’informations ou pour explorer le code, visitez le dépôt GitHub."
         }
     ]
 }
